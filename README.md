@@ -2,6 +2,14 @@
 
 The code from my video "C++ is the skill you need in the age of AI".
 
+![](pics/training.gif)
+
+round 1, the grey ones crashed
+
+![](pics/tracks.gif)
+
+the best car on tracks it has never seen, still crashes on one of them
+
 Every folder is how the code looks at the end of that part. There is no 18, the threads are already in 19.
 
 You need raylib for it. On Linux:
@@ -24,3 +32,5 @@ cmake --build --preset release
 ```
 
 All the tracks are in `tracks`.
+
+![](pics/all-tracks.png)
